@@ -1,14 +1,11 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 
-import { HelloWave } from '@/components/hello-wave';
-import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { Link } from 'expo-router';
 // import Shop from '../../components/demo1/Flexboxs';
 // import Sanpham23pnv2b  from '../../components/demo1/Props';
-import UsersManager  from '../../components/demo1/Danhba_Kiemtra';
+// import Sanpham3Sqlite  from '../../components/demo1/SanphamSqlite';
+// import AppNavigatorProduct from '../../components/demo1/AppNavigatorProduct';
+import { NavigationIndependentTree } from '@react-navigation/native';
+import AppNavigatorProduct from '@/components/demo1/AppNavigatorProduct';
 
 
 export default function HomeScreen() {
@@ -81,8 +78,10 @@ export default function HomeScreen() {
     // </ParallaxScrollView>
     // <Shop/>
     //  <Sanpham23pnv2b />
-    <UsersManager />
-  );
+    <NavigationIndependentTree>
+      <AppNavigatorProduct />
+    </NavigationIndependentTree>
+ );
 }
 
 const styles = StyleSheet.create({
